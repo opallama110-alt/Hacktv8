@@ -1,19 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemini Chatbot</title>
+    <title>Akademia Chatbot - Mentor Mahasiswa</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Highlight.js CSS for Code Syntax Highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="chat-container">
-        <div id="chat-box"></div>
+        <!-- Header Akademik -->
+        <header class="chat-header">
+            <h2>🎓 Akademia AI</h2>
+            <p>Mentor Pemrograman & Produktivitas Mahasiswa</p>
+        </header>
+
+        <div id="chat-box">
+            <!-- Pesan Sambutan Default -->
+            <div class="message model welcome-msg">
+                <strong>Halo! 👋</strong><br>
+                Saya adalah asisten akademikmu. Ada yang bisa saya bantu hari ini? 
+                Kamu bisa bertanya tentang kode, konsep pemrograman, atau tips produktivitas kuliah!
+            </div>
+        </div>
+
+        <!-- Suggestion Chips -->
+        <div class="suggestions" id="suggestions">
+            <button class="chip">Bantu review kode saya</button>
+            <button class="chip">Jelaskan konsep OOP</button>
+            <button class="chip">Cara debug error JS</button>
+        </div>
+
         <form id="chat-form">
-            <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off"/>
-            <button type="submit">Send</button>
+            <input type="text" id="user-input" placeholder="Ketik pertanyaanmu di sini..." autocomplete="off"/>
+            <button type="submit">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
         </form>
     </div>
+
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Highlight.js for Syntax Highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    
     <script src="script.js"></script>
 </body>
 </html>
